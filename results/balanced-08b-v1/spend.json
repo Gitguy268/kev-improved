@@ -1,0 +1,15 @@
+{
+  "rate_usd_per_s": 0.00128924,
+  "worker_timeout_s": 17600,
+  "compute_upper_bound_usd_with_startup": 23.464168,
+  "phases": {
+    "baseline": {
+      "seconds": 183.019,
+      "limit_s": 3300
+    }
+  },
+  "status": "failed",
+  "error": "baseline failed: e_results)\n  File \"/.uv/.venv/lib/python3.13/site-packages/triton/runtime/autotuner.py\", line 56, in __init__\n    raise ValueError(f\"{param} contains names that are not kernel arguments: \"\n                     f\"{', '.join(unknown)}. Valid argument names are: {', '.join(self.arg_names)}.\")\nValueError: key contains names that are not kernel arguments: BT. Valid argument names are: h, ag_hm, pre_or_post_num_ranks, rank, seq_offsets, init_offsets, h0_seq_ids, h0, HV, K, V, BV, BK, FORWARD, INTRACARD_MODE, NUM_SEQ_ENTRIES, HAS_H0, STATE_V_FIRST.\nTraceback (most recent call last):\n  File \"/root/pilot/worker.py\", line 101, in <module>\n    run(args.stage,args.out)\n    ~~~^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/pilot/worker.py\", line 52, in run\n    score(\"baseline\",PARENT,parent)\n    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/pilot/worker.py\", line 42, in score\n    execute([Path(__file__).with_name(\"evaluate.py\"),phase,model,directory])\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/pilot/worker.py\", line 40, in execute\n    subprocess.run(cmd, check=True, timeout=remaining)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.13/subprocess.py\", line 578, in run\n    raise CalledProcessError(retcode, process.args,\n                             output=stdout, stderr=stderr)\nsubprocess.CalledProcessError: Command '['/.uv/.venv/bin/python', '/root/pilot/evaluate.py', 'baseline', 'jaredpalmer/kev-0.8b@9a45d25eb2ab761841196625383fa1dff0e56c1e', '/results/balanced-08b-v1/baseline']' returned non-zero exit status 1.\n",
+  "elapsed_s": 183.90993356799999,
+  "estimated_worker_cost_usd": 0.23710404275320832
+}

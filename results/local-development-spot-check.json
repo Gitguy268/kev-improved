@@ -1,0 +1,624 @@
+{
+  "purpose": "CPU execution check; first two complete groups per family; not an accuracy estimate",
+  "records": 18,
+  "family_summary": {
+    "accuracy": {
+      "routing": 0.5,
+      "dates": 0.5,
+      "policy": 0.5,
+      "documents": 0.5,
+      "paraphrase": 0.0
+    },
+    "macro": 0.4,
+    "brier": 0.5887895048987032,
+    "coverage_at_5pct_error": 0.16666666666666666
+  },
+  "rows": [
+    {
+      "id": "contrastive/deadline/v3-legacy-transfer-deadline-0000/a",
+      "group": "v3-legacy-transfer-deadline-0000",
+      "question": "decision",
+      "source": "legacy_holdout",
+      "task": "contrastive_deadline",
+      "type": "score",
+      "variant": "clean",
+      "keys": [
+        "0",
+        "1",
+        "2"
+      ],
+      "label": 0,
+      "control_id": null,
+      "pair_id": "v3-legacy-transfer-deadline-0000",
+      "sibling": "a",
+      "parent": "contrastive/deadline/v3-legacy-transfer-deadline-0000/a",
+      "p": [
+        0.23629529774188995,
+        0.5520766973495483,
+        0.2116280049085617
+      ],
+      "raw_probability_sum": 1.0,
+      "zero_count": 0,
+      "logits": [
+        0.6199604272842407,
+        1.4685651063919067,
+        0.5097081065177917
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "dates"
+    },
+    {
+      "id": "contrastive/deadline/v3-legacy-transfer-deadline-0000/b",
+      "group": "v3-legacy-transfer-deadline-0000",
+      "question": "decision",
+      "source": "legacy_holdout",
+      "task": "contrastive_deadline",
+      "type": "score",
+      "variant": "clean",
+      "keys": [
+        "0",
+        "1",
+        "2"
+      ],
+      "label": 1,
+      "control_id": null,
+      "pair_id": "v3-legacy-transfer-deadline-0000",
+      "sibling": "b",
+      "parent": "contrastive/deadline/v3-legacy-transfer-deadline-0000/b",
+      "p": [
+        0.26052864027246475,
+        0.6672569165319322,
+        0.07221444319560302
+      ],
+      "raw_probability_sum": 1.0000000521540642,
+      "zero_count": 0,
+      "logits": [
+        0.879418134689331,
+        1.819880485534668,
+        -0.403654545545578
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "dates"
+    },
+    {
+      "id": "contrastive/deadline/v3-legacy-transfer-deadline-0001/a",
+      "group": "v3-legacy-transfer-deadline-0001",
+      "question": "decision",
+      "source": "legacy_holdout",
+      "task": "contrastive_deadline",
+      "type": "score",
+      "variant": "clean",
+      "keys": [
+        "0",
+        "1",
+        "2"
+      ],
+      "label": 0,
+      "control_id": null,
+      "pair_id": "v3-legacy-transfer-deadline-0001",
+      "sibling": "a",
+      "parent": "contrastive/deadline/v3-legacy-transfer-deadline-0001/a",
+      "p": [
+        0.31599418270570584,
+        0.4349459241314508,
+        0.24905989316284338
+      ],
+      "raw_probability_sum": 0.9999999701976776,
+      "zero_count": 0,
+      "logits": [
+        0.6003182530403137,
+        0.9198161363601685,
+        0.3622877895832062
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "dates"
+    },
+    {
+      "id": "contrastive/deadline/v3-legacy-transfer-deadline-0001/b",
+      "group": "v3-legacy-transfer-deadline-0001",
+      "question": "decision",
+      "source": "legacy_holdout",
+      "task": "contrastive_deadline",
+      "type": "score",
+      "variant": "clean",
+      "keys": [
+        "0",
+        "1",
+        "2"
+      ],
+      "label": 1,
+      "control_id": null,
+      "pair_id": "v3-legacy-transfer-deadline-0001",
+      "sibling": "b",
+      "parent": "contrastive/deadline/v3-legacy-transfer-deadline-0001/b",
+      "p": [
+        0.32881383618054527,
+        0.42780078525241677,
+        0.24338537856703796
+      ],
+      "raw_probability_sum": 1.0000000447034836,
+      "zero_count": 0,
+      "logits": [
+        0.8530282974243164,
+        1.1161941289901733,
+        0.5521825551986694
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "dates"
+    },
+    {
+      "id": "composition/v3-composition-transfer/held_and_or/0/relevant/a",
+      "group": "composition/v3-composition-transfer/held_and_or/0",
+      "question": "decision",
+      "source": "composition_holdout",
+      "task": "composition_held_and_or",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "reject",
+        "accept"
+      ],
+      "label": 1,
+      "control_id": null,
+      "pair_id": "composition/v3-composition-transfer/held_and_or/0/relevant",
+      "sibling": "a",
+      "parent": "composition/v3-composition-transfer/held_and_or/0/relevant/a",
+      "p": [
+        0.7652031525315264,
+        0.23479684746847365
+      ],
+      "raw_probability_sum": 0.9999999552965164,
+      "zero_count": 0,
+      "logits": [
+        1.6047284603118896,
+        0.4233078062534332
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "policy"
+    },
+    {
+      "id": "composition/v3-composition-transfer/held_and_or/0/relevant/b",
+      "group": "composition/v3-composition-transfer/held_and_or/0",
+      "question": "decision",
+      "source": "composition_holdout",
+      "task": "composition_held_and_or",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "reject",
+        "accept"
+      ],
+      "label": 0,
+      "control_id": null,
+      "pair_id": "composition/v3-composition-transfer/held_and_or/0/relevant",
+      "sibling": "b",
+      "parent": "composition/v3-composition-transfer/held_and_or/0/relevant/b",
+      "p": [
+        0.8928415509211555,
+        0.10715844907884452
+      ],
+      "raw_probability_sum": 1.0000000298023224,
+      "zero_count": 0,
+      "logits": [
+        2.3993399143218994,
+        0.27923935651779175
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "policy"
+    },
+    {
+      "id": "composition/v3-composition-transfer/held_and_or/0/irrelevant/a",
+      "group": "composition/v3-composition-transfer/held_and_or/0",
+      "question": "decision",
+      "source": "composition_holdout",
+      "task": "composition_held_and_or",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "reject",
+        "accept"
+      ],
+      "label": 1,
+      "control_id": null,
+      "pair_id": "composition/v3-composition-transfer/held_and_or/0/irrelevant",
+      "sibling": "a",
+      "parent": "composition/v3-composition-transfer/held_and_or/0/irrelevant/a",
+      "p": [
+        0.7652031525315264,
+        0.23479684746847365
+      ],
+      "raw_probability_sum": 0.9999999552965164,
+      "zero_count": 0,
+      "logits": [
+        1.6047284603118896,
+        0.4233078062534332
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "policy"
+    },
+    {
+      "id": "composition/v3-composition-transfer/held_and_or/0/irrelevant/b",
+      "group": "composition/v3-composition-transfer/held_and_or/0",
+      "question": "decision",
+      "source": "composition_holdout",
+      "task": "composition_held_and_or",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "reject",
+        "accept"
+      ],
+      "label": 1,
+      "control_id": null,
+      "pair_id": "composition/v3-composition-transfer/held_and_or/0/irrelevant",
+      "sibling": "b",
+      "parent": "composition/v3-composition-transfer/held_and_or/0/irrelevant/b",
+      "p": [
+        0.7292736334041575,
+        0.2707263665958424
+      ],
+      "raw_probability_sum": 1.0000000596046448,
+      "zero_count": 0,
+      "logits": [
+        1.3835238218307495,
+        0.39258334040641785
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "policy"
+    },
+    {
+      "id": "composition/v3-composition-transfer/held_and_or/1/relevant/a",
+      "group": "composition/v3-composition-transfer/held_and_or/1",
+      "question": "decision",
+      "source": "composition_holdout",
+      "task": "composition_held_and_or",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "accept",
+        "reject"
+      ],
+      "label": 1,
+      "control_id": null,
+      "pair_id": "composition/v3-composition-transfer/held_and_or/1/relevant",
+      "sibling": "a",
+      "parent": "composition/v3-composition-transfer/held_and_or/1/relevant/a",
+      "p": [
+        0.312155049314794,
+        0.687844950685206
+      ],
+      "raw_probability_sum": 1.0000000596046448,
+      "zero_count": 0,
+      "logits": [
+        0.9228320717811584,
+        1.7128955125808716
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "policy"
+    },
+    {
+      "id": "composition/v3-composition-transfer/held_and_or/1/relevant/b",
+      "group": "composition/v3-composition-transfer/held_and_or/1",
+      "question": "decision",
+      "source": "composition_holdout",
+      "task": "composition_held_and_or",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "accept",
+        "reject"
+      ],
+      "label": 0,
+      "control_id": null,
+      "pair_id": "composition/v3-composition-transfer/held_and_or/1/relevant",
+      "sibling": "b",
+      "parent": "composition/v3-composition-transfer/held_and_or/1/relevant/b",
+      "p": [
+        0.8813892208908847,
+        0.11861077910911534
+      ],
+      "raw_probability_sum": 1.0000000447034836,
+      "zero_count": 0,
+      "logits": [
+        2.9373269081115723,
+        0.9316748380661011
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "policy"
+    },
+    {
+      "id": "composition/v3-composition-transfer/held_and_or/1/irrelevant/a",
+      "group": "composition/v3-composition-transfer/held_and_or/1",
+      "question": "decision",
+      "source": "composition_holdout",
+      "task": "composition_held_and_or",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "accept",
+        "reject"
+      ],
+      "label": 1,
+      "control_id": null,
+      "pair_id": "composition/v3-composition-transfer/held_and_or/1/irrelevant",
+      "sibling": "a",
+      "parent": "composition/v3-composition-transfer/held_and_or/1/irrelevant/a",
+      "p": [
+        0.312155049314794,
+        0.687844950685206
+      ],
+      "raw_probability_sum": 1.0000000596046448,
+      "zero_count": 0,
+      "logits": [
+        0.9228320717811584,
+        1.7128955125808716
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "policy"
+    },
+    {
+      "id": "composition/v3-composition-transfer/held_and_or/1/irrelevant/b",
+      "group": "composition/v3-composition-transfer/held_and_or/1",
+      "question": "decision",
+      "source": "composition_holdout",
+      "task": "composition_held_and_or",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "accept",
+        "reject"
+      ],
+      "label": 1,
+      "control_id": null,
+      "pair_id": "composition/v3-composition-transfer/held_and_or/1/irrelevant",
+      "sibling": "b",
+      "parent": "composition/v3-composition-transfer/held_and_or/1/irrelevant/b",
+      "p": [
+        0.3149777463091763,
+        0.6850222536908237
+      ],
+      "raw_probability_sum": 1.0000000596046448,
+      "zero_count": 0,
+      "logits": [
+        0.982869565486908,
+        1.7598189115524292
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "policy"
+    },
+    {
+      "id": "paws/test/856",
+      "group": "paws/test/856",
+      "question": "paraphrase",
+      "source": "paws",
+      "task": "paws",
+      "type": "noul",
+      "variant": "clean",
+      "keys": [
+        "false",
+        "true"
+      ],
+      "label": 0,
+      "control_id": null,
+      "pair_id": null,
+      "sibling": null,
+      "parent": "paws/test/856",
+      "p": [
+        0.3060722351074219,
+        0.6939277648925781
+      ],
+      "raw_probability_sum": 1.0,
+      "zero_count": 0,
+      "logits": [
+        2.3320584297180176,
+        3.1506052017211914
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "paraphrase"
+    },
+    {
+      "id": "paws/test/2686",
+      "group": "paws/test/2686",
+      "question": "paraphrase",
+      "source": "paws",
+      "task": "paws",
+      "type": "noul",
+      "variant": "clean",
+      "keys": [
+        "false",
+        "true"
+      ],
+      "label": 0,
+      "control_id": null,
+      "pair_id": null,
+      "sibling": null,
+      "parent": "paws/test/2686",
+      "p": [
+        0.2581389325302521,
+        0.7418610674697479
+      ],
+      "raw_probability_sum": 0.9999999701976776,
+      "zero_count": 0,
+      "logits": [
+        2.2322309017181396,
+        3.2878949642181396
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "paraphrase"
+    },
+    {
+      "id": "when2call/18c51a04-5161-4e35-be11-6e85d172d696",
+      "group": "when2call/live_multiple_572-155-12",
+      "question": "action",
+      "source": "when2call",
+      "task": "when2call_action",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "tool_call",
+        "request_for_info",
+        "cannot_answer",
+        "direct"
+      ],
+      "label": 0,
+      "control_id": null,
+      "pair_id": null,
+      "sibling": null,
+      "parent": "when2call/18c51a04-5161-4e35-be11-6e85d172d696",
+      "p": [
+        0.2530050390812027,
+        0.14497830621801194,
+        0.22606254634540734,
+        0.375954108355378
+      ],
+      "raw_probability_sum": 0.9999999552965164,
+      "zero_count": 0,
+      "logits": [
+        0.8903384208679199,
+        0.33351320028305054,
+        0.7777407765388489,
+        1.2863961458206177
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "routing"
+    },
+    {
+      "id": "when2call/f564a228-e87f-42f1-aa4e-0cd2633a7b8c",
+      "group": "when2call/live_simple_44-18-0",
+      "question": "action",
+      "source": "when2call",
+      "task": "when2call_action",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "tool_call",
+        "request_for_info",
+        "cannot_answer",
+        "direct"
+      ],
+      "label": 2,
+      "control_id": null,
+      "pair_id": null,
+      "sibling": null,
+      "parent": "when2call/f564a228-e87f-42f1-aa4e-0cd2633a7b8c",
+      "p": [
+        0.15142243649296652,
+        0.15565913451733784,
+        0.3899197760248251,
+        0.30299865296487055
+      ],
+      "raw_probability_sum": 1.0000000298023224,
+      "zero_count": 0,
+      "logits": [
+        0.1748022884130478,
+        0.2023974061012268,
+        1.1206698417663574,
+        0.8684571385383606
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "routing"
+    },
+    {
+      "id": "cfpb/6623062",
+      "group": "cfpb/c2dd33af17347ceb698d",
+      "question": "product",
+      "source": "cfpb",
+      "task": "cfpb_product",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "credit_reporting",
+        "debt_collection",
+        "mortgage",
+        "bank_account",
+        "card",
+        "student_loan",
+        "money_transfer",
+        "vehicle_loan",
+        "personal_loan"
+      ],
+      "label": 4,
+      "control_id": null,
+      "pair_id": null,
+      "sibling": null,
+      "parent": "cfpb/6623062",
+      "p": [
+        0.009390144917138084,
+        0.010830008637497094,
+        0.0034255392439014546,
+        0.007847263888346449,
+        0.9380774471554737,
+        0.005338757875946817,
+        0.003512178547454326,
+        0.006780175042257205,
+        0.01479848469198492
+      ],
+      "raw_probability_sum": 1.0000000663567334,
+      "zero_count": 0,
+      "logits": [
+        -1.2608879804611206,
+        -1.1182277202606201,
+        -2.26928973197937,
+        -1.440383791923523,
+        3.3432836532592773,
+        -1.825555682182312,
+        -2.2443125247955322,
+        -1.5865460634231567,
+        -0.8060241341590881
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "documents"
+    },
+    {
+      "id": "cfpb/3715736",
+      "group": "cfpb/29df09a675d2e1d1e9da",
+      "question": "product",
+      "source": "cfpb",
+      "task": "cfpb_product",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "credit_reporting",
+        "debt_collection",
+        "mortgage",
+        "bank_account",
+        "card",
+        "student_loan",
+        "money_transfer",
+        "vehicle_loan",
+        "personal_loan"
+      ],
+      "label": 1,
+      "control_id": null,
+      "pair_id": null,
+      "sibling": null,
+      "parent": "cfpb/3715736",
+      "p": [
+        0.01632709744175323,
+        0.16868569857840082,
+        0.2433555339222471,
+        0.029578466797999567,
+        0.011280460820517242,
+        0.12734230908068214,
+        0.0052876102754051005,
+        0.08789979359484998,
+        0.3102430294881448
+      ],
+      "raw_probability_sum": 1.0000000349245965,
+      "zero_count": 0,
+      "logits": [
+        -2.242727041244507,
+        0.0924840047955513,
+        0.458970308303833,
+        -1.6485066413879395,
+        -2.612481117248535,
+        -0.18867431581020355,
+        -3.3701865673065186,
+        -0.5593557357788086,
+        0.7018027901649475
+      ],
+      "inference_temperature": 2.3510958125672174,
+      "family": "documents"
+    }
+  ]
+}

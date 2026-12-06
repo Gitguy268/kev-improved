@@ -1,0 +1,34 @@
+{
+  "warm_start_tensors": 372,
+  "parameters": {
+    "model_with_unmerged_adapter": 763740480,
+    "trainable": 11347456
+  },
+  "training_records": 1920,
+  "training_question_types": {
+    "choice": 849,
+    "score": 299,
+    "noul": 1083
+  },
+  "all_training_records_fit": true,
+  "cross_split_state_group_or_id_overlap": 0,
+  "ordered_scale_checks_passed": true,
+  "probe_token_ranges": {
+    "8192": [
+      8191,
+      8192
+    ],
+    "16384": [
+      16383,
+      16383
+    ]
+  },
+  "max_worker_compute_with_startup_usd": 23.464168,
+  "phase_bounds_usd": {
+    "baseline": 4.254492,
+    "training": 10.829616000000001,
+    "evaluation": 6.832972000000001
+  },
+  "device": "cpu",
+  "torch": "2.15.0"
+}

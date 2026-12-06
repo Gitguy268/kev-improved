@@ -1,0 +1,41 @@
+{
+  "baseline": {
+    "accuracy": {
+      "routing": 0.13333333333333333,
+      "dates": 0.4,
+      "policy": 0.5416666666666666,
+      "documents": 0.8514957264957265,
+      "paraphrase": 0.675
+    },
+    "macro": 0.5202991452991453,
+    "brier": 0.34969280538483466,
+    "coverage_at_5pct_error": 0.44623655913978494
+  },
+  "candidate": {
+    "accuracy": {
+      "routing": 0.18,
+      "dates": 0.35,
+      "policy": 0.4791666666666667,
+      "documents": 0.8461538461538461,
+      "paraphrase": 0.6375
+    },
+    "macro": 0.49856410256410255,
+    "brier": 0.35924753486835515,
+    "coverage_at_5pct_error": 0.4477726574500768
+  },
+  "macro_delta": -0.021735042735042787,
+  "paired_ci95": [
+    -0.04993674277137726,
+    0.002855994297776984
+  ],
+  "gates": {
+    "macro_gain": false,
+    "paired_ci": false,
+    "document_regression": true,
+    "brier_regression": true
+  },
+  "quality_pass": false,
+  "development_selected": true,
+  "serving_pass": true,
+  "preferred": "original"
+}

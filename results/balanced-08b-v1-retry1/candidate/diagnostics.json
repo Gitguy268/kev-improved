@@ -1,0 +1,154 @@
+{
+  "reordered_questions": 92,
+  "option_flip_rate": 0.07608695652173914,
+  "long_document_lookup": [
+    {
+      "nominal": 8192,
+      "depth": 0.05,
+      "tokens": 8192,
+      "correct": true
+    },
+    {
+      "nominal": 8192,
+      "depth": 0.05,
+      "tokens": 8192,
+      "correct": true
+    },
+    {
+      "nominal": 8192,
+      "depth": 0.05,
+      "tokens": 8192,
+      "correct": true
+    },
+    {
+      "nominal": 8192,
+      "depth": 0.05,
+      "tokens": 8192,
+      "correct": true
+    },
+    {
+      "nominal": 8192,
+      "depth": 0.5,
+      "tokens": 8192,
+      "correct": true
+    },
+    {
+      "nominal": 8192,
+      "depth": 0.5,
+      "tokens": 8192,
+      "correct": true
+    },
+    {
+      "nominal": 8192,
+      "depth": 0.5,
+      "tokens": 8192,
+      "correct": true
+    },
+    {
+      "nominal": 8192,
+      "depth": 0.5,
+      "tokens": 8192,
+      "correct": true
+    },
+    {
+      "nominal": 8192,
+      "depth": 0.95,
+      "tokens": 8191,
+      "correct": true
+    },
+    {
+      "nominal": 8192,
+      "depth": 0.95,
+      "tokens": 8191,
+      "correct": true
+    },
+    {
+      "nominal": 8192,
+      "depth": 0.95,
+      "tokens": 8191,
+      "correct": true
+    },
+    {
+      "nominal": 8192,
+      "depth": 0.95,
+      "tokens": 8191,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.05,
+      "tokens": 16383,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.05,
+      "tokens": 16383,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.05,
+      "tokens": 16383,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.05,
+      "tokens": 16383,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.5,
+      "tokens": 16383,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.5,
+      "tokens": 16383,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.5,
+      "tokens": 16383,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.5,
+      "tokens": 16383,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.95,
+      "tokens": 16383,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.95,
+      "tokens": 16383,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.95,
+      "tokens": 16383,
+      "correct": true
+    },
+    {
+      "nominal": 16384,
+      "depth": 0.95,
+      "tokens": 16383,
+      "correct": true
+    }
+  ],
+  "lookup_accuracy": {
+    "8192": 1,
+    "16384": 1
+  }
+}

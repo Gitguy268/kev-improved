@@ -1,0 +1,23 @@
+{
+  "provenance": [
+    "r15-08b-a-v9",
+    "r15-08b-a-devtools",
+    "r15-08b-a-docs"
+  ],
+  "temperature": 2.3510958125672174,
+  "questions": 1286,
+  "records": 934,
+  "metrics": {
+    "accuracy": {
+      "routing": 0.16666666666666666,
+      "dates": 0.35,
+      "policy": 0.4583333333333333,
+      "documents": 0.842391304347826,
+      "paraphrase": 0.6
+    },
+    "macro": 0.4834782608695652,
+    "brier": 0.34666160894662684,
+    "coverage_at_5pct_error": 0.4681181959564541
+  },
+  "kind": "recomputed from upstream predictions"
+}

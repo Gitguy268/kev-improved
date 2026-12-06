@@ -1,0 +1,15 @@
+{
+  "http_types": [
+    "noul",
+    "choice",
+    "score"
+  ],
+  "cache_hits": 13,
+  "max_isolation_delta": 0.0011000000000000454,
+  "passed": true,
+  "median_ms": {
+    "fresh": 8.387767999977314,
+    "cached": 6.028882999999041
+  },
+  "peak_gpu_bytes": 3940724224
+}

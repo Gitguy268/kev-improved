@@ -1,0 +1,10 @@
+{
+  "baseline.log": "6508f23e7bbe8df4ec76ee37c01b17a4f16c6c060636fe27a3a01c2eef464360",
+  "manifest.json": "afec4dfd2dac22d65e52582a162b2b9665a71781a4c98675fe34bdaf3bd25d67",
+  "spend.json": "78e6503586318ad6550a130d709945e2c3dba94a3d9b0f06095a52e09f369064",
+  "baseline/development.json": "118288b2688a985627f93fc45f743edd5ec5a308633750ea4a2b343a6dc4fbfa",
+  "baseline/diagnostics.json": "90795dd20f6106855154ebf81f7f1408cc0c25daf6c694f7e6c263ce4df699d1",
+  "baseline/environment.json": "5c6aa09eb02c56e3370b1d594ec8d956f760e91ddabf890ee375ff03e2a1dd8c",
+  "baseline/test.json": "123ec46f1025b4b655d4a6282aed7bf28092a948cf87e5391241a04bd3aeeb81",
+  "baseline/timing.json": "92ee60d500add45c48c911efb8b989caf7901eb4f5e3d3baf997a4fafd28d781"
+}

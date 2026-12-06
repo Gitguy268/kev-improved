@@ -1,0 +1,81 @@
+{
+  "code": "556167b5b151152cb4101629e25d883e9ead5094",
+  "parent": "jaredpalmer/kev-0.8b@9a45d25eb2ab761841196625383fa1dff0e56c1e",
+  "base": "Qwen/Qwen3.5-0.8B-Base",
+  "base_revision": "dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68",
+  "seed": 41921,
+  "inputs": {
+    "v9/transfer-v9/test.jsonl": "048abea5e12c73c3a622ce5836898c00fa43766e0bf48fb2459e77ee9873497f",
+    "devtools-v1/test.jsonl": "2fb7c2a239fef923bcb62c0eee9d6884a608ce30e5e74a4e6b9082787679767f",
+    "documents-v1/test.jsonl": "742d04a1abc2207bd3e4f24b281f483cdc69238e4da747cbbc3774e836f2e557",
+    "v9/transfer-v9/development.jsonl": "53872ba045564315cf3c3dd8fb656e76441c6c514b1a7ff985ff0db3955710cf",
+    "devtools-v1/development.jsonl": "3df3aa83890c43db65ac73b5bb6e4fbb1466362fc1a25dbd383d4d2edd0a1fe6",
+    "documents-v1/development.jsonl": "bfca7b41b0d8553b03f9781f48c942dfea368ce19b8508794316e555de8280f5",
+    "round3/transfer-r3/calibration.jsonl": "cd7e41d744476a231424bcb4883ecb011aa51c23318862f4641e86f3c4b83c28",
+    "decision-v2/train.jsonl": "06aa8aa3b50a093fd24eb6899ef83159da94c669f1d6b0b90d9b1a1c083451d9"
+  },
+  "files": {
+    "test.jsonl": {
+      "sha256": "693cc0ba7722555e9d9dc80deb9b85805c23e7e0c1e054f1247e49dc62c87a25",
+      "records": 940,
+      "questions": 1302,
+      "groups": 833,
+      "sources": {
+        "contrastive": 40,
+        "composition_holdout": 96,
+        "paws": 80,
+        "when2call": 150,
+        "cfpb": 574
+      }
+    },
+    "development.jsonl": {
+      "sha256": "bc7eafa007a3d7d01d4724598200ef2879bcb07c42d0d6233fa487a0a567bcb9",
+      "records": 934,
+      "questions": 1286,
+      "groups": 824,
+      "sources": {
+        "legacy_holdout": 40,
+        "composition_holdout": 96,
+        "paws": 80,
+        "when2call": 150,
+        "cfpb": 568
+      }
+    },
+    "calibration.jsonl": {
+      "sha256": "f851d88d91f793ed4da438687c29c250c7039ec9b79ab58dadb048db81ad1c29",
+      "records": 300,
+      "questions": 300,
+      "groups": 300,
+      "sources": {
+        "tweet_offensive": 60,
+        "emotion": 60,
+        "mmlu": 60,
+        "sciq": 60,
+        "qnli": 60
+      }
+    },
+    "train.jsonl": {
+      "sha256": "e69900e0f85b7de0d7b7c7c126bb08daf3efae19584a1163c3b480f512136c58",
+      "records": 1920,
+      "questions": 2231,
+      "groups": 1248,
+      "sources": {
+        "banking77": 94,
+        "yelp": 107,
+        "pilot_policy": 288,
+        "pilot_routing": 384,
+        "pilot_dates": 288,
+        "mnli": 95,
+        "dbpedia14": 82,
+        "imdb": 94,
+        "boolq": 102,
+        "agnews": 102,
+        "sst5": 102,
+        "amazon": 90,
+        "trec": 92
+      }
+    }
+  },
+  "overlap_removals": {},
+  "replay": 960
+}

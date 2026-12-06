@@ -1,0 +1,22 @@
+{
+  "rate_usd_per_s": 0.00128924,
+  "worker_timeout_s": 17600,
+  "compute_upper_bound_usd_with_startup": 23.464168,
+  "phases": {
+    "baseline": {
+      "seconds": 294.815,
+      "limit_s": 3300
+    },
+    "training": {
+      "seconds": 246.1,
+      "limit_s": 8400
+    },
+    "evaluation": {
+      "seconds": 145.869,
+      "limit_s": 5300
+    }
+  },
+  "status": "finished",
+  "elapsed_s": 703.476728156,
+  "estimated_worker_cost_usd": 0.9069503370078416
+}

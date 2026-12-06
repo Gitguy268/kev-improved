@@ -1,0 +1,118 @@
+{
+  "environment": {
+    "packages": {
+      "torch": "2.15.0",
+      "transformers": "5.23.0",
+      "peft": "0.21.3",
+      "flash-linear-attention": null,
+      "triton": null,
+      "causal-conv1d": null,
+      "mlx": null,
+      "mlx-lm": null
+    },
+    "device": "cpu",
+    "gpu": null,
+    "backend": "torch",
+    "dtype": "float32",
+    "triton_f32_default": null,
+    "attention": "eager",
+    "deltanet": {
+      "forward": "transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5GatedDeltaNet.forward",
+      "causal_conv1d_fn": "transformers.models.qwen3_5.modeling_qwen3_5.causal_conv1d_fn",
+      "torch_chunk_gated_delta_rule": "transformers.models.qwen3_5.modeling_qwen3_5.torch_chunk_gated_delta_rule"
+    }
+  },
+  "rows": [
+    {
+      "id": "smoke",
+      "group": "smoke",
+      "question": "delivered",
+      "source": "probe",
+      "task": "smoke",
+      "type": "noul",
+      "variant": "clean",
+      "keys": [
+        "false",
+        "true"
+      ],
+      "label": 1,
+      "control_id": null,
+      "pair_id": null,
+      "sibling": null,
+      "parent": "smoke",
+      "p": [
+        0.11387141539443846,
+        0.8861285846055615
+      ],
+      "raw_probability_sum": 1.0000000223517418,
+      "zero_count": 0,
+      "logits": [
+        0.4854651093482971,
+        2.537257194519043
+      ],
+      "inference_temperature": 2.3510958125672174
+    },
+    {
+      "id": "smoke",
+      "group": "smoke",
+      "question": "team",
+      "source": "probe",
+      "task": "smoke",
+      "type": "choice",
+      "variant": "clean",
+      "keys": [
+        "invoice",
+        "letter"
+      ],
+      "label": 0,
+      "control_id": null,
+      "pair_id": null,
+      "sibling": null,
+      "parent": "smoke",
+      "p": [
+        0.8860702712700577,
+        0.11392972872994234
+      ],
+      "raw_probability_sum": 0.9999999776482582,
+      "zero_count": 0,
+      "logits": [
+        2.6274335384368896,
+        0.5762190222740173
+      ],
+      "inference_temperature": 2.3510958125672174
+    },
+    {
+      "id": "smoke",
+      "group": "smoke",
+      "question": "cost",
+      "source": "probe",
+      "task": "smoke",
+      "type": "score",
+      "variant": "clean",
+      "keys": [
+        "0",
+        "1",
+        "2"
+      ],
+      "label": 1,
+      "control_id": null,
+      "pair_id": null,
+      "sibling": null,
+      "parent": "smoke",
+      "p": [
+        0.3044350561836328,
+        0.5509002476394029,
+        0.14466469617696429
+      ],
+      "raw_probability_sum": 1.0000000596046448,
+      "zero_count": 0,
+      "logits": [
+        0.44212308526039124,
+        1.0352190732955933,
+        -0.3019160032272339
+      ],
+      "inference_temperature": 2.3510958125672174
+    }
+  ],
+  "latency_ms": 2332.8802500036545
+}
